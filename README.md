@@ -7,6 +7,7 @@ files instead of outside knowledge.
 ## Try it online
 
 Open the live [Northwind Knowledge Assistant dashboard](https://rag-chatbot-manav.streamlit.app/).
+
 Enter your OpenAI API key, upload PDF, TXT, or CSV documents, and build a
 knowledge base to start asking questions.
 
